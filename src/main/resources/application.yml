@@ -1,0 +1,28 @@
+spring:
+  profiles:
+    active: local
+  application:
+    name: yu-ai-agent_xxw
+server:
+    port: 8123
+    servlet:
+      context-path: /api
+
+
+
+# swagger+knife4j   http://localhost:8123/api/doc.html
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    tags-sorter: alpha
+    operations-sorter: alpha
+  api-docs:
+    path: /v3/api-docs
+  group-configs:
+    - group: 'default'
+      paths-to-match: '/**'
+      packages-to-scan: cn.xxw.yuaiagent.controller
+knife4j:
+  enable: true
+  setting:
+    language: zh_cn
